@@ -1,6 +1,11 @@
-# eHospital React Application
+# eHeath Final Project
+##### Acassia Arnaud and Jacky Yim - uOttawa Fall 2025 - DTI 6302 Prof. Ali Abbas - eHealth Final Project
 
-A React application built with Vite, TypeScript, and Tailwind CSS.
+### Code
+This file is the code for one of our UI frames designed in Figma: [here](https://www.figma.com/design/GsqGLPjV6r0gKhrgIPBuFo/eHospital-Redesign_5902_25Summer?node-id=3932-8014&p=f&t=eIIitYbLJXbflKcd-0)
+
+### Description
+It is code for the second frame of the Doctor portal dashboard flow (Selection between appoinment views). It is a simply proof of concept for our work. 
 
 ## Getting Started
 
@@ -64,15 +69,3 @@ ehospital-custom/
 ├── postcss.config.js
 └── tsconfig.json
 ```
-
-## Technologies
-
-- **React 18** - UI library
-- **TypeScript** - Type safety
-- **Vite** - Build tool and dev server
-- **Tailwind CSS** - Utility-first CSS framework
-- **React Router** - Routing (if needed)
-
-## Notes
-
-This project was converted from an Anima-generated project to a standalone React application. Some image URLs may still reference Anima CDN - these should be replaced with local assets or your own image hosting service.
